@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outil de Résumé de Texte</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <h1>Générateur de Résumé</h1>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <div class="intro">
+            <h2>Résumez vos textes longs rapidement</h2>
+            <p>Cet outil vous permet de synthétiser des articles, rapports ou cours en quelques secondes. Collez simplement votre texte ci-dessous pour commencer.</p>
+        </div>
+
+        <div class="app-layout">
+            <div class="box input-box">
+                <div class="box-header">
+                    <label for="input-text">Texte d'origine</label>
+                    <span id="word-count" class="badge">0 mots</span>
+                </div>
+                <textarea id="input-text" placeholder="Collez le texte à résumer ici..."></textarea>
+                <div class="actions">
+                    <button id="clear-btn" class="btn btn-outline">Effacer</button>
+                    <button id="summarize-btn" class="btn btn-primary">Générer le résumé</button>
+                </div>
+            </div>
+
+            <div class="box output-box">
+                <div class="box-header">
+                    <label>Résultat du résumé</label>
+                    <div class="output-actions">
+                        <button id="copy-btn" class="btn btn-small btn-outline" title="Copier le texte">Copier</button>
+                        <button id="download-btn" class="btn btn-small btn-outline" title="Télécharger en fichier texte">Télécharger</button>
+                    </div>
+                </div>
+                <div id="output-area" class="content-area">
+                    <p class="placeholder-text">Le résumé apparaîtra ici après le traitement.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="info-section">
+            <h3>Comment ça fonctionne ?</h3>
+            <p>Le programme analyse le contenu de votre texte, repère les phrases et les concepts les plus importants, et génère une version raccourcie qui en conserve le sens global. C'est idéal pour gagner du temps lors de vos lectures.</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 - Projet de génération de résumé par Fatima Zohra Benterki</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
